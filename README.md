@@ -22,7 +22,7 @@ Currently looking for full-time Software Developer roles. May 2026 graduate.
 
 ### LeetCode
 
-300+ DSA problems solved · 75+ SQL problems solved · [Profile](https://leetcode.com/u/Apurvkumar26/)
+600+ DSA problems solved · 200+ SQL problems solved · [Profile](https://leetcode.com/u/Apurvkumar26/)
 
 <img width="1440" height="346" alt="image" src="https://github.com/user-attachments/assets/83b64c64-4530-4aef-a226-eea04af8399a" />
 
